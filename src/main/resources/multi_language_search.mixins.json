@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "net.arthurorsi.multilanguagesearch.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "net.arthurorsi.multilanguagesearch.mixin.MultiLanguageSearchMixinPlugin",
+  "client": [
+    "ReiItemEntryStackMixin",
+    "SessionSearchTreesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
